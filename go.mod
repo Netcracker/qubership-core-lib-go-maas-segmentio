@@ -4,7 +4,7 @@ go 1.25.7
 
 require (
 	github.com/netcracker/qubership-core-lib-go-maas-client/v3 v3.2.0
-	github.com/segmentio/kafka-go v0.4.50
+	github.com/segmentio/kafka-go v0.4.51
 	github.com/stretchr/testify v1.11.1
 )
 
